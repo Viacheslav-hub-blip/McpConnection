@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/mcp_connection/__init__.py
+src/mcp_connection/load_tools.py
+src/mcp_connection/make_mcp_client.py
+src/mcpconnection.egg-info/PKG-INFO
+src/mcpconnection.egg-info/SOURCES.txt
+src/mcpconnection.egg-info/dependency_links.txt
+src/mcpconnection.egg-info/requires.txt
+src/mcpconnection.egg-info/top_level.txt
